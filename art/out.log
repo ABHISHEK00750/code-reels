@@ -1,0 +1,20 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.10)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Traceback (most recent call last):
+  File "C:\Users\abasavaraj\AppData\Local\Temp\claude\s\531726266593\scratchpad\fresh\code-reels\art\tulip_bouquet.py", line 952, in <module>
+    main()
+  File "C:\Users\abasavaraj\AppData\Local\Temp\claude\s\531726266593\scratchpad\fresh\code-reels\art\tulip_bouquet.py", line 946, in main
+    run_interactive(width, height)
+  File "C:\Users\abasavaraj\AppData\Local\Temp\claude\s\531726266593\scratchpad\fresh\code-reels\art\tulip_bouquet.py", line 853, in run_interactive
+    painter = make_painter(*fit_size(window, width, height))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abasavaraj\AppData\Local\Temp\claude\s\531726266593\scratchpad\fresh\code-reels\art\tulip_bouquet.py", line 773, in make_painter
+    return CodeReel(width, height) if REEL else Painter(width, height)
+                                                ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abasavaraj\AppData\Local\Temp\claude\s\531726266593\scratchpad\fresh\code-reels\art\tulip_bouquet.py", line 611, in __init__
+    font = load_font(size, BOLD)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abasavaraj\AppData\Local\Temp\claude\s\531726266593\scratchpad\fresh\code-reels\art\tulip_bouquet.py", line 604, in load_font
+    return pygame.font.Font(pygame.font.match_font(FONT_NAMES, bold=bold), size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: No such file or directory: 'C:/Program Files/Git/nonexistent\Fonts\consolab.ttf'.
